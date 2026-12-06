@@ -1,0 +1,9 @@
+# CodeRabbit (Frederick 06.12.2026): keine automatischen Reviews in diesem Repo – das Kontingent
+# (ca. 5 Reviews/Stunde für alle Repos) gehört den Release-Batches nach staging der Produkte.
+# Bei Bedarf einmal per Kommentar „@coderabbitai review“ anstoßen.
+reviews:
+  profile: chill
+  auto_review:
+    enabled: false
+    auto_incremental_review: false
+    drafts: false
